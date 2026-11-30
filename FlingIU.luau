@@ -1,9 +1,3 @@
---[[
-	NovaUI v1.0.0
-	Libreria de UI + automatizacion declarativa para Roblox (Luau)
-	Uso: local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/USUARIO/REPO/main/Library.lua"))()
-]]
-
 -- ===== Servicios =====
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
