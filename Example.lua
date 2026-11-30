@@ -1,5 +1,5 @@
 -- Ejemplo sencillo de NovaUI (cambia USUARIO/REPO por los tuyos)
-local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/USUARIO/REPO/main/Library.lua"))()
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/ELPAPIMC/Librarys/refs/heads/main/FlingIU.lua"))()
 
 local Window = Library:CreateWindow({
 	Title = "Mi Hub",
